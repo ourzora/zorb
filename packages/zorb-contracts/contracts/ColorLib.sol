@@ -715,7 +715,7 @@ library ColorLib {
             );
     }
 
-    /// get gradient color strings for the given addresss
+    /// get gradient color strings for the given address
     function gradientForAddress(address addr)
         internal
         pure
