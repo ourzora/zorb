@@ -5,15 +5,9 @@ import resolve from "rollup-plugin-node-resolve";
 import commonjs from "rollup-plugin-commonjs";
 import dts from "rollup-plugin-dts";
 
-import tinycolor from "tinycolor2";
-
 const commonPlugins = [
   resolve({ node: true }),
-  commonjs({
-    namedExports: {
-      tinycolor2: Object.keys(tinycolor),
-    },
-  }),
+  commonjs(),
   typescript({
     tsconfig: false,
     esModuleInterop: true,
