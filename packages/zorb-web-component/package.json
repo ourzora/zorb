@@ -25,9 +25,5 @@
     "rollup-plugin-svelte": "^7.1.0",
     "rollup-plugin-typescript": "^1.0.1"
   },
-  "dependencies": {
-    "@ethersproject/bytes": "^5.5.0",
-    "@types/tinycolor2": "^1.4.3",
-    "tinycolor2": "^1.4.2"
-  }
+  "dependencies": {}
 }
